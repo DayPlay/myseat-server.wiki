@@ -36,6 +36,14 @@ Content-Type: application/json
 </tr>
 <tr>
 <td>
+Response Header
+</td>
+<td>
+</td>
+200 / 400 / 404
+</tr>
+<tr>
+<td>
 Response
 </td>
 <td>

@@ -39,8 +39,8 @@ Content-Type: application/json
 Response Header
 </td>
 <td>
-</td>
 200 / 400 / 404
+</td>
 </tr>
 <tr>
 <td>

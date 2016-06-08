@@ -39,7 +39,7 @@ Content-Type: application/json
 Response Header
 </td>
 <td>
-200 / 400 / 404
+200
 </td>
 </tr>
 <tr>
@@ -62,5 +62,132 @@ Response
 </table>
 
 ### Sign in
+<table>
+<tr>
+<td>Description</td>
+<td>유저 로그인 API</td>
+</tr>
+<tr>
+<td>API</td>
+<td>POST http://52.193.21.34/sign_in</td>
+</tr>
+<tr>
+<td>Request Header</td>
+<td>
+Content-Type: application/json
+</td>
+</tr>
+<tr>
+<td>POST DATA</td>
+<td>
+<pre>
+{
+	"user": {
+		"user_id": 15,
+		"auth_token": "075c08be-9380-4d79-a279-9b4e2a981549"
+	}
+}
+</pre>
+</td>
+</tr>
+<tr>
+<td>
+Response Header
+</td>
+<td>
+200 OK / 400 Bad Request / 404 Not Found
+</td>
+</tr>
+<tr>
+<td>
+Response
+</td>
+<td>
+<pre>
+200
+{
+    "user": {
+        "id": 15,
+        "email": "tjstlr2010@gmail.com",
+        "nickname": "joungsik",
+        "auth_token": "075c08be-9380-4d79-a279-9b4e2a981549"
+    }
+}
 
+400
+{
+    "msg": "give me user info"
+}
+
+404
+{
+    "msg": "not fount user"
+}
+</pre>
+</td>
+</tr>
+</table>
 ### Sign out
+<table>
+<tr>
+<td>Description</td>
+<td>유저 로그아웃 API</td>
+</tr>
+<tr>
+<td>API</td>
+<td>POST http://52.193.21.34/sign_out</td>
+</tr>
+<tr>
+<td>Request Header</td>
+<td>
+Content-Type: application/json
+</td>
+</tr>
+<tr>
+<td>POST DATA</td>
+<td>
+<pre>
+{
+	"user": {
+		"user_id": 15,
+      	"auth_token" : "075c08be-9380-4d79-a279-9b4e2a9815419"
+	}
+}
+</pre>
+</td>
+</tr>
+<tr>
+<td>
+Response Header
+</td>
+<td>
+200 OK / 400 Bad Request / 404 Not Found
+</td>
+</tr>
+<tr>
+<td>
+Response
+</td>
+<td>
+<pre>
+200
+{
+    "user": {
+        "id": 15,
+        "deleted_at": 1465396361
+    }
+}
+
+400
+{
+    "msg": "give me user info"
+}
+
+404
+{
+    "msg": "not fount user"
+}
+</pre>
+</td>
+</tr>
+</table>

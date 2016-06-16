@@ -222,7 +222,7 @@ Content-Type: application/json
 		"gender": "M",
 		"phone": "01012345678",
 		"birthday": 1465208972680,
-                "work_place_id" : 10
+		"work_place_id": 10
 	}
 }
 </pre>

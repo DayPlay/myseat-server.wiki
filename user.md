@@ -23,12 +23,14 @@ Content-Type: application/json
 <pre>
 {
 	"user": {
-		"email": "test@test.com",
+		"email": "test2@test.com",
 		"encrypted_password": "am91bmdzaWtteXNlYXQ=",
-		"nickname": "joungsik",
+		"nickname": "joungasdsik2",
 		"gender": "M",
 		"phone": "01012345678",
-		"birthday": 1465208972680
+		"birthday": 1465208972680,
+		"is_admin": true,  // admin 일때만! 생략해도 괜찮음
+		"is_partner": true // partner 일때만! 생략해도 괜찮음
 	}
 }
 </pre>
